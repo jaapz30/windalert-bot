@@ -5,12 +5,12 @@
   "telegram_update_offset": 0,
   "spots": {
     "makkum": {
-      "last_alert_id": "swa-session-makkum-2026-12-11",
-      "event_date": "2026-12-11",
-      "level": "strong",
-      "reason": "sterke drukgradiënt · bovenwinds 17 kt · 98% ensemblekans",
-      "sent_at": "2026-12-11T00:29:57Z"
+      "last_alert_id": "swa-session-makkum-2026-12-12",
+      "event_date": "2026-12-12",
+      "level": "watch",
+      "reason": "sterke drukgradiënt · bovenwinds 16 kt",
+      "sent_at": "2026-12-12T07:49:36Z"
     }
   },
-  "updated_at": "2026-12-11T15:35:16Z"
+  "updated_at": "2026-12-12T07:49:36Z"
 }
